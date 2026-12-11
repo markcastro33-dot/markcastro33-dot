@@ -1,14 +1,16 @@
-# Mark Wilson Castro
+<p align="center"><img src="assets/banner.svg" alt="Mark Wilson Castro, GTM engineer and AI systems architect, Cebu City, Philippines" width="100%"></p>
 
-**GTM engineer and AI systems architect, Cebu City, Philippines.**
-Also known as Mark Castro and Mark Wilson Castro Solon (Mark Wilson Solon).
+<p align="center">
+<a href="https://markwilsonai.com"><img src="assets/btn-karen.svg" alt="Talk to Karen" height="40"></a>&nbsp;
+<a href="https://markwilsonai.com/gtm-engineer-philippines/"><img src="assets/btn-profile.svg" alt="Profile and results" height="40"></a>&nbsp;
+<a href="https://www.linkedin.com/in/mark-castro-gtm-ai"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+</p>
 
-I build agentic GTM systems: the agents, data and workflows that find the right accounts, research and qualify them, run outreach and book the meetings, connected from prospect data through to the CRM and reporting. It's the work volume SDR teams used to do by hand, and I led SDR work before I engineered its replacement.
+<p align="center"><sub>Also known as Mark Castro and Mark Wilson Castro Solon (Mark Wilson Solon)</sub></p>
 
-### Results
+I build **agentic GTM systems**: the agents, data and workflows that find the right accounts, research and qualify them, run outreach and book the meetings, connected from prospect data through to the CRM and reporting. It's the work volume SDR teams used to do by hand, and I led SDR work before I engineered its replacement.
 
-- **2K+** sales-qualified records from outbound campaigns I built across industries, starting from zero leads
-- **$1M+** qualified pipeline from the outbound, lifecycle and sales-development systems I built
+<p align="center"><img src="assets/stats.svg" alt="2K+ sales-qualified records; $1M+ qualified pipeline" width="100%"></p>
 
 ### What I build
 
@@ -19,13 +21,10 @@ I build agentic GTM systems: the agents, data and workflows that find the right 
 ### Try the work
 
 - **Karen**, my AI account executive, live on my site: ask her about my work and book a call → [markwilsonai.com](https://markwilsonai.com)
-- **The GTM agent** and **the GTM dashboard**, demo versions open on the site
-- Profile, results and background → [markwilsonai.com/gtm-engineer-philippines](https://markwilsonai.com/gtm-engineer-philippines/)
+- **The GTM agent** and **the GTM dashboard**: demo versions open on the site
 
 ### Tools I build with
 
-Clay · Apollo · Apify · Instantly · HubSpot · Python · n8n · LLM APIs · Voice AI
+`Clay` · `Apollo` · `Apify` · `Instantly` · `HubSpot` · `Python` · `n8n` · `LLM APIs` · `Voice AI`
 
-### Find me
-
-[Portfolio](https://markwilsonai.com) · [LinkedIn](https://www.linkedin.com/in/mark-castro-gtm-ai) · [RemoteWork.ph](https://remotework.ph/talent/euoflndr9mo6)
+<p align="center"><a href="https://markwilsonai.com"><img src="assets/btn-site.svg" alt="markwilsonai.com" height="40"></a></p>
