@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Also known as Mark Castro and Mark Wilson Castro Solon (Mark Wilson Solon)</sub></p>
 
-I build **agentic GTM systems**: the agents, data and workflows that find the right accounts, research and qualify them, run outreach and book the meetings, connected from prospect data through to the CRM and reporting. It's the work volume SDR teams used to do by hand, and I led SDR work before I engineered its replacement.
+I build **custom AI agents that run top-of-funnel GTM with precision**: hyper-precise account targeting, enrichment and verification, deliverability, and outbound that turns into booked pipeline. It's the work volume SDR teams used to do by hand, and I led SDR work before I built the agents that do it.
 
 <p align="center"><img src="assets/stats.svg" alt="2K+ sales-qualified records; $1M+ qualified pipeline" width="100%"></p>
 
