@@ -12,6 +12,10 @@ I build **custom AI agents that run top-of-funnel GTM with precision**: hyper-pr
 
 <p align="center"><img src="assets/stats.svg" alt="2K+ sales-qualified records; $1M+ qualified pipeline" width="100%"></p>
 
+**Outbound results, Jan–Jun 2026 (from the Instantly dashboard):** 949 opportunities · $718,500 opportunity value · 5.23% reply rate · 162K emails sent. [See the dashboard →](https://markwilsonai.com/gtm-engineer-philippines/#instantly-results)
+
+<sub>Client and company names are withheld under the non-disclosure agreements I work under. References are available on request, and the systems are live to test on my site.</sub>
+
 ### What I build
 
 - **Agentic outbound:** AI agents that research accounts, enrich and verify contacts, build and send campaigns, follow up and book meetings
