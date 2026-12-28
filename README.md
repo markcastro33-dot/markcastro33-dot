@@ -1,25 +1,13 @@
-<p align="center"><img src="assets/banner.svg" alt="Mark Wilson Castro, GTM engineer, Cebu City, Philippines" width="100%"></p>
+<img src="assets/banner.svg" alt="Mark Wilson Castro, AI growth and GTM engineer" width="100%">
 
-<p align="center">
-<a href="https://markwilsonai.com"><img src="assets/btn-karen.svg" alt="Talk to Karen" height="40"></a>&nbsp;
-<a href="https://markwilsonai.com/gtm-engineer-philippines/"><img src="assets/btn-profile.svg" alt="Profile and results" height="40"></a>&nbsp;
-<a href="https://www.linkedin.com/in/mark-i-like-building-stuff/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
-</p>
+I build AI agents and the systems around outbound: account research, enrichment, deliverability, reply handling and CRM routing. I worked in sales before I started building. Based in Cebu City, Philippines.
 
-<p align="center"><sub>Also known as Mark Castro and Mark Wilson Castro Solon (Mark Wilson Solon)</sub></p>
+<a href="https://markwilsonai.com/gate?next=https%3A%2F%2Fgtm.markwilsonai.com%2F"><img src="assets/card-gtm.svg" alt="GTM agent: finds accounts that fit a company and drafts the outreach" width="268"></a> <a href="https://markwilsonai.com/gate?next=%2F%23karen"><img src="assets/card-karen.svg" alt="Karen: a voice and video assistant that answers questions and books calls" width="268"></a> <a href="https://markwilsonai.com/gate?next=https%3A%2F%2Fdashboard.markwilsonai.com%2F"><img src="assets/card-dashboard.svg" alt="Pipeline dashboard: demos, deals and account signals in one view, with sample data" width="268"></a>
 
-I'm a GTM engineer in Cebu City. I spent years in sales development, and now I build the systems behind outbound: account targeting, enrichment and verification, deliverability, and the follow-up that turns replies into meetings.
+All three run live. The source is private, and I'm happy to walk through how they work.
 
-**Recent results** (January to June 2026, from Instantly): 949 opportunities, $718,500 in pipeline value, a 5.23% reply rate across 162K emails. [See the dashboard](https://markwilsonai.com/gtm-engineer-philippines/#instantly-results)
+**Works with** Python, FastAPI, React, n8n, HubSpot, Instantly, Clay, Apollo and Apify
 
-<sub>Client names are withheld under NDA. References on request.</sub>
+[Work and results](https://markwilsonai.com/gtm-engineer-philippines/) · [LinkedIn](https://www.linkedin.com/in/mark-i-like-building-stuff/)
 
-### What I work on
-
-- Outbound systems, from account research and enrichment through to campaigns and booked meetings
-- Karen, the voice assistant on [my site](https://markwilsonai.com). Ask her about my work or book a call
-- Qualification, CRM routing and reporting
-
-### Tools
-
-`Clay` · `Apollo` · `Apify` · `Instantly` · `HubSpot` · `Python` · `n8n`
+<sub>Also known as Mark Castro and Mark Wilson Castro Solon (Mark Wilson Solon)</sub>
